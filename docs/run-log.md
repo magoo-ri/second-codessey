@@ -20,5 +20,11 @@
 
 <img width="975" height="1009" alt="스크린샷 2026-11-30 오후 6 41 15" src="https://github.com/user-attachments/assets/7a8865fa-2a44-4860-ac4a-7f2137d587a8" />
 
+<img width="975" height="567" alt="스크린샷 2026-11-30 오후 6 45 53" src="https://github.com/user-attachments/assets/48feb66d-b257-4aa4-b495-ef59873367d8" />
+
+<img width="975" height="901" alt="스크린샷 2026-11-30 오후 6 40 36" src="https://github.com/user-attachments/assets/3645426e-74c2-4cc0-a127-6c1db5f30d0e" />
+
+
+
 
 
