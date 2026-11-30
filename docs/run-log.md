@@ -10,4 +10,8 @@
 
 <img width="975" height="957" alt="스크린샷 2026-11-30 오후 6 25 42" src="https://github.com/user-attachments/assets/51fa120d-19da-4694-b03d-1344f2f7d6ef" />
 
+<img width="975" height="859" alt="스크린샷 2026-11-30 오후 6 39 37" src="https://github.com/user-attachments/assets/70d0502c-b81b-4f95-a2bb-305349eb3f00" />
+
+<img width="975" height="686" alt="스크린샷 2026-11-30 오후 6 39 56" src="https://github.com/user-attachments/assets/6b4ccd18-ee40-478b-a802-3fe9299b1312" />
+
 
